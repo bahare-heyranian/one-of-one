@@ -35,7 +35,7 @@ export const About = () => {
             className="flex items-center gap-2 text-xs text-[#E9DDCA]"
           >
             <FaInstagram className="text-[#9A805F]" />
-            <span dir="ltr" className="text-[10px]">@beniamiir</span>
+            <span dir="ltr" className="text-[10px]">@l00k_truck</span>
           </a>
 
         </div>
@@ -44,7 +44,7 @@ export const About = () => {
         <div className="flex items-start gap-2 py-1 text-xs leading-6 text-[#D5C5A8]">
           <IoLocationOutline className="mt-1 shrink-0 text-sm text-[#9A805F]" />
           <span className="text-[10px]">
-            شهرک غرب، بلوار ایران زمین، جنب مجتمع گلستان
+           شهرک غرب، بلوار ایران زمین، جنب مجتمع گلستان، جنب بوستان ایران زمین
           </span>
         </div>
 
