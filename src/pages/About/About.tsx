@@ -29,13 +29,13 @@ export const About = () => {
           </a>
 
           <a
-            href="https://instagram.com/beniamiir"
+            href="https://www.instagram.com/l00k_truck/"
             target="_blank"
             rel="noreferrer"
             className="flex items-center gap-2 text-xs text-[#E9DDCA]"
           >
             <FaInstagram className="text-[#9A805F]" />
-            <span dir="ltr" className="text-[10px]">@l00k_truck</span>
+            <span dir="ltr" className="text-[10px]">l00k_truck</span>
           </a>
 
         </div>

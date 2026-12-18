@@ -41,7 +41,7 @@ export const MenuData: TMenuData[] = [
   {
     name: "چای و دمنوش",
     image: tea,
-    price: 70,
+    price: 90,
     detail: "چای تازه‌دم و دمنوش‌های گیاهی با عطر و طعم طبیعی"
   },
 ]
